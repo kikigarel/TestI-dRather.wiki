@@ -1,4 +1,4 @@
-Welcome to the TestI-dRather wiki!
+# ** Welcome to the TestI-dRather wiki! **
 
 # surfreport/{beachId}
 
